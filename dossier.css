@@ -1,0 +1,74 @@
+dialog.hc,.hc-sheet .window-content {
+  --ink:#192f2a; --paper:#f5f2e7; --seal:#93382b;
+  color:var(--ink);
+  background:repeating-linear-gradient(0deg,#71522505 0 1px,transparent 1px 4px),var(--paper);
+  color-scheme:light;
+}
+dialog.hc {width:min(590px,94vw);max-height:92vh;padding:0;border:0;border-radius:4px;box-shadow:0 24px 80px #0007;font:15px/1.45 Arial,sans-serif}
+.hc::backdrop {background:#081816aa}
+.hc [hidden]{display:none!important}
+.hc header,.hc footer,.hc nav,.hc section>div {display:flex;align-items:center;gap:14px}
+.hc header {background:#163931;color:#fff;padding:14px 24px;letter-spacing:2px}
+.hc header span,.hc small,.hc footer span,.hc-file {font:12px monospace}
+.hc button,.hc-new,.hc-sheet button.hc-file {background:#18473b;color:white;border:0;border-radius:2px;cursor:pointer;padding:7px 14px;width:auto;height:auto}
+.hc header button {margin-left:auto;font-size:20px;background:none;padding:0}
+.hc button:hover,.hc-new:hover,.hc-sheet button.hc-file:hover {background:#316454}
+.hc button:disabled {opacity:.4;cursor:default}
+.hc nav {padding:0 24px;background:#e6e2d4;font-size:13px}
+.hc nav span {flex:1;text-align:center;padding:12px 0;border-bottom:3px solid transparent}
+.hc .active {border-color:var(--seal);font-weight:bold}
+.hc .done:before {content:"✓ ";color:#25674e}
+.hc section {padding:28px;min-height:330px}
+.hc small {color:var(--seal);letter-spacing:2px}
+.hc h2 {font:bold 28px Georgia,serif;color:inherit;margin:5px 0 22px;border:none;text-shadow:none}
+.hc label {display:block;flex:1;font-weight:bold;margin:10px 0;font-size:13px}
+.hc :is(input,textarea,select) {display:block;box-sizing:border-box;width:100%;margin-top:4px;border:1px solid #abb2a7;background:#fff9;color:#142520;padding:8px;font:16px monospace;height:auto;border-radius:2px}
+.hc p {color:#505e55;font-size:14px}
+.hc footer {justify-content:space-between;border-top:1px solid #bfbeb1;padding:16px 24px}
+.hc dl {display:grid;grid-template-columns:125px 1fr;gap:6px}
+.hc dd {margin:0;font:15px monospace;overflow-wrap:anywhere;white-space:pre-wrap}
+.hc-sheet .window-header {background:#14382e;color:#fff}
+.hc-sheet .window-content {--color-text-primary:#192f2a;--input-text-color:#192f2a;--input-background-color:#fff8;--dg-agent-list-row-border:1px dotted #747f71}
+.hc-sheet .window-content .left-bar {background:#e2e4d8;border-right:1px solid #abb2a7;padding:5px;overflow-y:auto}
+.hc-sheet .left-bar .profile-img {filter:grayscale(.7) sepia(.17);border:4px solid #fffdf5;box-shadow:0 2px 6px #13281f33;box-sizing:border-box}
+.hc-sheet button.hc-file {width:100%;text-transform:uppercase;letter-spacing:1px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-bottom:6px}
+.hc-sheet .header-name-fields input[name=name] {font:bold 17px Georgia,serif;color:#193e32}
+.hc-sheet .stats-wrapper {border-block:2px solid #33594d;background:#ffffff61}
+.hc-sheet .window-content nav.tabs {background:#dcdaca;border-bottom:2px solid #33594d}
+.hc-sheet nav.tabs [data-tab] {color:#193e32;text-shadow:none}
+.hc-sheet nav.tabs .active {color:#912f24;box-shadow:inset 0 -3px #912f24}
+.hc-sheet .right-bar :is(h2,h3) {color:#224c40;font-family:Georgia,serif;border-color:#859387}
+.hc-sheet .right-bar tr:nth-child(even) {background:#2c59440b}
+.hc-sheet .rollable:hover {color:#983429;text-shadow:none;text-decoration:underline}
+
+dialog.hc-welcome {width:min(700px,94vw);padding:0;max-height:92dvh;overflow:auto;background:#151712;color:#f2ecda;border:1px solid #625f49;border-radius:5px;box-shadow:0 25px 100px #000b;font:16px/1.5 Arial,sans-serif;container-type:inline-size}
+.hc-welcome::backdrop {background:#080b09dc}
+.hc-banner {display:flex;align-items:center;justify-content:center;aspect-ratio:3;background:repeating-linear-gradient(124deg,#ffffff03 0 1px,transparent 1px 4px),radial-gradient(ellipse at 30% 45%,#26291d,#090a08);border-bottom:1px solid #696342}
+.hc-banner img {width:100%;display:block;border:0}
+.hc-banner svg {width:25%}
+.hc-banner>div {font:1000 9cqw/1 Arial,sans-serif;letter-spacing:-.4cqw;width:69%;white-space:nowrap;transform:scaleX(.62);transform-origin:left}
+.hc-banner small {display:block;text-align:center;font:700 2.5cqw monospace;letter-spacing:1.55cqw;width:111cqw;margin-top:1.5cqw}
+.hc-brief {padding:clamp(18px,5cqw,36px)}
+.hc-brief small {font:12px monospace;letter-spacing:2px;color:#bed46c}
+.hc-brief h2 {margin:12px 0 4px;font:bold 30px Georgia,serif;overflow-wrap:anywhere;color:inherit;border:0;text-shadow:none}
+.hc-brief p {color:#cbc8b9;margin:0 0 24px}
+.hc-brief>div {display:flex;flex-wrap:wrap;gap:12px}
+.hc-brief button {font:bold 15px Arial;padding:12px 18px;height:auto;width:auto;background:#bfce78;color:#101307;border:1px solid #bfce78;border-radius:3px;cursor:pointer}
+.hc-brief button+button {background:transparent;color:#e3e7c2;border-color:#747858}
+.hc-brief button:hover {background:#e3ed9b;color:#121506}
+.hc-brief label {display:flex;align-items:center;gap:8px;margin-top:22px;font-size:13px;color:#c1bfaf;cursor:pointer}
+.hc-brief input {margin:0;accent-color:#bfd36a}
+dialog.hc-studio {width:96vw;height:94dvh;padding:0;border:1px solid #536353;background:#121816;color:#eee;overflow:hidden}
+.hc-studio[open] {display:flex;flex-direction:column}
+.hc-studio>div {display:flex;align-items:center;gap:12px;padding:12px;flex-wrap:wrap;font:14px Arial}
+.hc-studio output {flex:1;color:#c5d58b}
+.hc-studio input {width:85px;background:#fff;color:#111;padding:6px}
+.hc-studio button {width:auto;height:auto;background:#35433e;color:white;border:0;padding:9px;cursor:pointer}
+.hc-studio button:last-child {color:#121816;background:#c5d58b}
+.hc-studio iframe {width:100%;flex:1;border:0;min-height:0}
+.hc-studio::backdrop {background:#080b09db}
+.hc-banner img:not(:only-child) {width:25%}
+dialog.hc[data-era=archive],.hc-sheet[data-era=archive] .window-content {--paper:#efe2c4;font-family:Courier,monospace}
+.hc[data-era=archive] header,.hc-sheet[data-era=archive] button.hc-file {background:#59402b}
+dialog.hc[data-era=outlaw],.hc-sheet[data-era=outlaw] .window-content {--paper:#e0e8e7;font-family:monospace}
+.hc[data-era=outlaw] header,.hc-sheet[data-era=outlaw] button.hc-file {background:#233b50}
