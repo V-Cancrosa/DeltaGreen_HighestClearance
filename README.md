@@ -1,4 +1,4 @@
-# Highest Clearance 0.3.0
+# Highest Clearance 0.4.0
 
 Nieoficjalny moduł po polsku dla Foundry VTT 14 i systemu deltagreen 2.x. Prototyp przygotowany na podstawie kodu systemu af4e26d. Wymaga testu w działającym świecie.
 
@@ -17,7 +17,7 @@ Rozpakuj ZIP do katalogu danych Foundry tak, aby powstał plik
 
 1. W katalogu aktorów kliknij „Załóż akta agenta”. Wymagane uprawnienie do tworzenia aktorów.
 2. Uzupełnij tożsamość, przydział i sposób kontaktu. Epoka zmienia podpowiedzi fabularne. Jeden szkic na użytkownika i świat jest zapisywany lokalnie do czasu utworzenia postaci.
-3. Sprawdź spis akt. Po zatwierdzeniu powstaje aktor. Wybór profesji uruchamia kreator systemu w jego języku. Anulowanie tego kroku pozostawia aktora w świecie. Wróć przez przycisk nad zdjęciem lub przeciągnij profesję na kartę.
+3. Sprawdź kartę agenta. Po zatwierdzeniu powstaje aktor. Wybór profesji uruchamia kreator systemu w jego języku. Anulowanie tego kroku pozostawia aktora w świecie. Wróć przez przycisk nad zdjęciem lub przeciągnij profesję na kartę.
 4. Pseudonim, epoka i kontakt trafiają do flag aktora. Nie wpisuj tam tajnych notatek MG. Edycja akt bez przypisywania profesji aktualizuje tylko dane osobowe i flagi.
 
 ## Test po instalacji
@@ -32,20 +32,15 @@ Po wczytaniu świata możesz potwierdzić odbiór lub przejść do tworzenia pos
 
 Moduł próbuje wczytać opcjonalny plik banner.png obok module.json (proporcje 3:1). Jeśli go brakuje, wyświetla wbudowany znak i tytuł. Demo korzysta z wbudowanej wersji.
 
-## Driver Card Studio
+## Dokumenty rekrutacyjne
 
-Nowe akta zaczynają się od fikcyjnej karty kierowcy. „Wróć do akt” pomija ten dokument lub odrzuca jego niezapisane zmiany. „Dołącz kartę” przenosi dane do formularza i zapisuje je w szkicu nowej postaci. Wiek liczony jest na koniec roku kampanii. W formularzu można go poprawić. Rok i styl zmienisz ponownie przez edycję karty. JSON studia obejmuje kartę bez ustawień kampanii.
+W katalogu aktorów wybierz „Załóż akta agenta”. Ustaw rok przed rozpoczęciem. Zakładki pozwalają przechodzić między dokumentami w dowolnej kolejności. „Dołącz do akt” zatwierdza dokument. Zmiana danych wymaga ponownego zatwierdzenia, a zmiana roku otwiera ponownie wszystkie trzy dokumenty.
 
-- 1940–1989 — papier, sepia i maszynopis
-- 1990–2001 — chłodne barwy i raster
-- Od 2002 — współczesna karta w kolorach stanu
+1. Prawo jazdy dostarcza danych osobowych i portretu. Możesz wczytać JSON z Driver Card Studio lub wyeksportować sam dokument. Portret do 330 KB. Wiek liczony na koniec roku kampanii.
+2. Wyciąg z akt kadrowych określa pracodawcę, wykształcenie i opcjonalnie profesję.
+3. Raport terenowy zawiera kryptonim, sekcję, legendę i uwagi.
+4. Karta agenta zbiera dokumenty. Po utworzeniu agenta wybrana profesja uruchamia konfigurację w Delta Green. Otwórz ponownie akta nad zdjęciem, aby zobaczyć bieżące statystyki, umiejętności i wyposażenie.
 
-Portret dołączany do akt powinien mieć do 330 KB. Używaj danych fikcyjnych. Karta i portret są zapisywane we flagach aktora, niezależnie od awatara Foundry.
+Rok wybiera styl teczki. Do 1989 są to akta papierowe, w latach 1990–2001 wyświetlacz Outlaw, od 2002 widok mobilny. Wygląd nawiązuje do epoki. Nie zapewnia szyfrowania. Wpisuj wyłącznie fikcyjne dane dostępne dla osób mających dostęp do aktora. Portret dokumentu przechowywany jest osobno od awatara.
 
-Opcjonalne logo.png w katalogu modułu zastępuje symbol w nagłówku powitania. Pełny banner.png ma pierwszeństwo.
-
-## Wydanie testowe
-
-[Manifest instalacyjny Foundry](https://github.com/V-Cancrosa/DeltaGreen_HighestClearance/raw/main/module.json) · [Pobierz demo HTML](https://github.com/V-Cancrosa/DeltaGreen_HighestClearance/raw/main/demo.html)
-
-Demo uruchamia się lokalnie w przeglądarce. Testy wykonano w Chromium z symulacją API Foundry. Przed sesją sprawdź moduł na kopii świata.
+[Demo HTML](https://github.com/V-Cancrosa/DeltaGreen_HighestClearance/raw/main/demo.html) uruchamia się lokalnie i symuluje aktora z przykładowymi cechami oraz sprzętem. Wymaga testu w Foundry przed sesją.
