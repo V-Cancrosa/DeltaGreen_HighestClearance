@@ -323,8 +323,28 @@ function recruit(actor=null){
   if(document.querySelector("dialog.dg-net,dialog.hc"))return;
   const store=recruitKey(actor);
   let d={name:actor?.name||"",year:new Date().getFullYear(),state:"CA",heightCm:178};
-  try{Object.assign(d,JSON.parse(localStorage.getItem(store)));}catch{}
-  let stage=Number.isInteger(d.stage)&&paths[d.role]?d.stage:0,busy=false;
+  let stage=0,busy=false;
+  try{
+    const draft=JSON.parse(localStorage.getItem(store));
+    if(draft && typeof draft==="object"){
+      for(const field of ["name","state","heightCm","city","sex","eyes","rank","specialty","birth","trace","contact","unit","alias","cover","portrait"]){
+        if(typeof draft[field]==="string")d[field]=draft[field];
+      }
+      if(!STATES.some(s=>s[0]===d.state))d.state="CA";
+      const year=Number(draft.year);
+      if(Number.isInteger(year)&&year>=1940&&year<=2099){
+        d.year=year;
+        if(Number.isInteger(draft.role)&&paths[draft.role]){
+          d.role=draft.role;
+          if(Number.isInteger(draft.stage)&&draft.stage>=0&&draft.stage<=4)stage=draft.stage;
+          const path=paths[d.role];
+          if(stage>1&&(!d.name||!path[6].includes(d.rank)||!path[8].includes(d.specialty)))stage=1;
+          if(stage>2&&(!/^\d{4}-\d{2}-\d{2}$/.test(d.birth)||!STATES.find(s=>s[0]===d.state)[6].includes(d.city)))stage=2;
+          if(stage>3&&(!d.trace||!d.contact))stage=3;
+        }
+      }
+    }
+  }catch{}
   const dlg=document.createElement("dialog");
   dlg.className="dg-net";
   dlg.setAttribute("aria-label","Kreator postaci");
@@ -461,7 +481,10 @@ function recruit(actor=null){
         const file={alias:d.alias,unit:d.unit,year:+d.year,era,cover:d.cover,job,driver,collected:[0,1,2],sources:{role:d.role,rank:d.rank,specialty:d.specialty,trace:d.trace,contact:d.contact},notes:[p[1],d.rank,d.specialty,p[9]+" — "+d.trace,d.contact].join("\n")};
         const patch={name:d.name,[`flags.${id}.file`]:file};
         for(const [k,v] of Object.entries(bio))patch["system.biography."+k]=v;
-        if(actor)await actor.update(patch);
+        if(actor){
+          if(actor.getFlag(id,"file")||hasJob(actor))throw Error("Agent został już skonfigurowany");
+          if(await actor.update(patch)===false)throw Error("Anulowano zapis");
+        }
         else actor=await Actor.create({type:"agent",...foundry.utils.expandObject(patch)},{renderSheet:false,hcRecruit:true});
         if(!actor)throw Error("createActor");
         try{localStorage.removeItem(store);}catch{}
@@ -770,16 +793,16 @@ function welcome() {
       <div><button autofocus>Potwierdź odbiór</button><button>Kreator postaci</button></div>
       <label><input type="checkbox"> Nie pokazuj przy kolejnych wejściach</label>
     </div>`;
+  const art = game.modules?.get(id)?.flags?.art;
   const logo = new Image();
   logo.alt = "Highest Clearance";
   logo.onload = () => dialog.querySelector(".hc-banner svg")?.replaceWith(logo);
-  if (import.meta.url.includes("dossier.js")) logo.src = new URL("logo.png",import.meta.url);
+  if (art?.logo) logo.src = new URL(art.logo,import.meta.url);
   const banner = dialog.querySelector(".hc-banner");
   const img = new Image();
   img.alt = "Highest Clearance · Delta Green · Foundry VTT";
   img.onload = () => banner.replaceChildren(img);
-  if (import.meta.url.endsWith(".js") || import.meta.url.includes(".js?"))
-    img.src = new URL("banner.png", import.meta.url).href;
+  if (art?.banner) img.src = new URL(art.banner, import.meta.url).href;
   dialog.querySelector("h2").textContent = "Witaj, " + game.user.name + ".";
   if (game.user.isGM) dialog.querySelector("p").textContent = "Kanał otwarty. Sprawdź akta zespołu i rozpocznij odprawę.";
   const [enter,create] = dialog.querySelectorAll("button");

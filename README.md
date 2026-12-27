@@ -1,4 +1,4 @@
-# Highest Clearance 0.5.0
+# Highest Clearance 0.5.1
 
 Nieoficjalny moduł po polsku dla Foundry VTT 14 i systemu deltagreen 2.x. Prototyp przygotowany na podstawie kodu systemu af4e26d. Wymaga testu w działającym świecie.
 
@@ -33,3 +33,9 @@ Wspólnym źródłem jest stanowy rejestr kierowców. Wiek liczony jest na konie
 Po zatwierdzeniu akt moduł uruchamia konfigurację profesji z kompendium Delta Green, jeśli ma do niej dostęp. System oferuje dwie odmiany wspólnej profesji antropologa i historyka. Antropolog korzysta z wariantu Anthropology, historyk z Archeology. Jeśli kreator systemowy zostanie anulowany, aktor pozostanie zapisany. Profesję można przeciągnąć na jego kartę. W istniejących aktach zachowano edycję dokumentów i import JSON prawa jazdy.
 
 [Demo HTML](https://github.com/V-Cancrosa/DeltaGreen_HighestClearance/raw/main/demo.html) zawiera symulację API z przykładowymi cechami i sprzętem. Sprawdź przed sesją w Foundry powiązanie profesji, zapis i rzuty. W ustawieniach przycisk Highest Clearance przywraca ekran powitalny.
+
+## Kontrola wersji 0.5.1
+
+Test lokalny z katalogu repozytorium wymaga Playwright dla Pythona i Chromium w /usr/bin/chromium. Uruchom `python tests/smoke.py`. Test obejmuje sześć zawodów, utworzenie pustego aktora w symulacji i wznowienie uszkodzonego szkicu.
+
+Opcjonalne grafiki powitania można wskazać w module.json w polach `flags.art.logo` i `flags.art.banner` jako ścieżki względem modułu. Domyślnie działa wbudowany znak.
