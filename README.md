@@ -2,6 +2,12 @@
 
 Nieoficjalny moduł po polsku dla Foundry VTT 14 i systemu deltagreen 2.x. Prototyp przygotowany na podstawie kodu systemu af4e26d. Wymaga testu w działającym świecie.
 
+## Instalacja w Foundry VTT 14
+
+Wybierz Add-on Modules → Install Module. W polu Manifest URL wklej poniższy adres i kliknij Install. Następnie włącz moduł w świecie Delta Green. Logowanie do GitHuba nie jest wymagane.
+
+`https://github.com/V-Cancrosa/DeltaGreen_HighestClearance/raw/main/module.json`
+
 ## Instalacja ręczna
 
 Rozpakuj ZIP do katalogu danych Foundry tak, aby powstał plik
@@ -43,4 +49,3 @@ Opcjonalne logo.png w katalogu modułu zastępuje symbol w nagłówku powitania.
 [Manifest instalacyjny Foundry](https://github.com/V-Cancrosa/DeltaGreen_HighestClearance/raw/main/module.json) · [Pobierz demo HTML](https://github.com/V-Cancrosa/DeltaGreen_HighestClearance/raw/main/demo.html)
 
 Demo uruchamia się lokalnie w przeglądarce. Testy wykonano w Chromium z symulacją API Foundry. Przed sesją sprawdź moduł na kopii świata.
-Repozytorium prywatne wymaga logowania na GitHubie. W Foundry użyj instalacji ręcznej z archiwum ZIP.
