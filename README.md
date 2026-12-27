@@ -40,7 +40,7 @@ Opcjonalne logo.png w katalogu modułu zastępuje symbol w nagłówku powitania.
 
 ## Wydanie testowe
 
-[Manifest instalacyjny Foundry](https://github.com/V-Cancrosa/DeltaGreen_HighestClearance/releases/latest/download/module.json) · [Pobierz demo HTML](https://github.com/V-Cancrosa/DeltaGreen_HighestClearance/releases/latest/download/demo.html)
+[Manifest instalacyjny Foundry](https://github.com/V-Cancrosa/DeltaGreen_HighestClearance/raw/main/module.json) · [Pobierz demo HTML](https://github.com/V-Cancrosa/DeltaGreen_HighestClearance/raw/main/demo.html)
 
 Demo uruchamia się lokalnie w przeglądarce. Testy wykonano w Chromium z symulacją API Foundry. Przed sesją sprawdź moduł na kopii świata.
 Repozytorium prywatne wymaga logowania na GitHubie. W Foundry użyj instalacji ręcznej z archiwum ZIP.
