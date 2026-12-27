@@ -2,7 +2,7 @@
   "id": "dg-highest-clearance",
   "title": "Delta Green | Highest Clearance",
   "description": "Akta osobowe, rekrutacja i odprawy dla agentów Delta Green.",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14",
@@ -27,5 +27,5 @@
   ],
   "url": "https://github.com/V-Cancrosa/DeltaGreen_HighestClearance",
   "manifest": "https://github.com/V-Cancrosa/DeltaGreen_HighestClearance/raw/main/module.json",
-  "download": "https://github.com/V-Cancrosa/DeltaGreen_HighestClearance/raw/v0.4.0/dg-highest-clearance.zip"
+  "download": "https://github.com/V-Cancrosa/DeltaGreen_HighestClearance/raw/v0.5.0/dg-highest-clearance.zip"
 }

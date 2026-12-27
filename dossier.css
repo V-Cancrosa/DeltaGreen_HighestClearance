@@ -133,3 +133,63 @@ dialog.hc {width:min(970px,96vw);background:#161912;color:#e4e0ce;border:1px sol
 .hc[data-era=modern] .board:before {content:"▂▄▆█    ◈     DG   /   SECURE                                      ▣";white-space:pre;grid-column:1/-1;color:#c4c6a9;font:12px monospace;overflow:hidden}
 .hc-banner img:not(:only-child) {width:25%}
 @media(min-width:741px){.hc[data-era=modern] .board .photo {grid-row:3/5}}
+dialog.dg-net{width:min(980px,96vw);padding:0;max-height:94dvh;color:#e3e7d8;background:#111713;border:1px solid #57624d;border-radius:8px;box-shadow:0 28px 90px #000b;font:15px/1.4 Arial,sans-serif;color-scheme:light}
+.dg-net::backdrop{background:#090e0bdb}
+.dg-net *{box-sizing:border-box}
+.dg-net header,.dg-net footer,.net-actions,.net-id{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.dg-net header,.dg-net footer{padding:10px 24px;font:12px monospace;letter-spacing:1px;color:#b9c9ae}
+.dg-net header svg{width:37px}
+.dg-net header b{font:bold 17px Arial;letter-spacing:3px;color:#e3edcc}
+.dg-net header span{margin-right:auto}
+.dg-net button{width:auto;height:auto;background:#243126;border:1px solid #485642;padding:9px 16px;color:#edf2de;font:14px Arial;cursor:pointer;border-radius:4px}
+.dg-net button:hover{outline:2px solid #afd579}
+.dg-net header button{font-size:21px;padding:2px 10px}
+.netdesk{display:grid;grid-template-columns:190px minmax(0,1fr);border-block:1px solid #374136}
+.dg-net nav{padding:24px 0}
+.dg-net nav div{padding:14px;color:#939f93;font:14px Arial;border-left:3px solid transparent}
+.dg-net nav small{margin-right:9px;font:12px monospace}
+.dg-net .now{border-color:#c1df77;background:#293326;color:#e1efa9}
+.dg-net .past small{color:#bbe37c}
+.dg-net main{padding:26px;background:linear-gradient(#a6ad780c 1px,transparent 1px),linear-gradient(90deg,#a6ad780c 1px,transparent 1px),radial-gradient(ellipse at 50% 50%,#39443a,#1b231f);background-size:30px 30px,30px 30px,auto}
+.dg-net form{--brand:#183e61;background:#faf9f4;color:#172327;box-shadow:0 12px 30px #0007;border-radius:7px;overflow:hidden;margin:0}
+.dg-net .net-url{padding:11px 18px;font:12px monospace;background:#d9dedb;color:#435249}
+.dg-net h2{margin:0;padding:19px 28px;background:var(--brand);color:white;border:0;text-shadow:none;font:bold 29px Georgia}
+.dg-net section{padding:22px 28px}
+.dg-net h3{margin:0 0 16px;font:bold 20px Georgia;color:var(--brand);border:none}
+.dg-net .faculty{--brand:#73233c}
+.dg-net .faculty h2{border-bottom:5px solid #c9ab6a}
+.dg-net .clinic{--brand:#00655f;background:#eefafa}
+.dg-net .lab{--brand:#473991}
+.dg-net .military{--brand:#404834;background:#edeadd;font-family:monospace}
+.dg-net .private{--brand:#85402d;background:#fff7ee}
+.dg-net .dmv{--brand:#245178}
+.dg-net .agency h2,.dg-net .military h2,.dg-net .dmv h2{font:bold 23px Arial;text-transform:uppercase;letter-spacing:1px}
+.dg-net .lab h2,.dg-net .clinic h2{font:27px Arial}
+.dg-net .private h2{font:italic 32px Georgia}
+.dg-net .start,.dg-net .final{--brand:#19231c;background:#18211b;color:#e2eadb;border:1px solid #50604d}
+.dg-net :is(.start,.final) .net-url{background:#29352c;color:#bcceaf}
+.dg-net .start h2,.dg-net .final h2{font:bold 29px Arial;padding-bottom:0}
+.dg-net .roles,.dg-net .net-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.dg-net .roles button{text-align:left;padding:17px;font:13px Arial;color:#afbfaa}
+.dg-net .roles b{display:block;color:#f0f3db;font-size:18px;margin:6px 0}
+.dg-net .roles small{color:#bedb84;font:12px monospace}
+.dg-net label{display:block;font:bold 13px Arial;margin:0 0 10px}
+.dg-net :is(input,textarea,select){display:block;width:100%;margin-top:5px;background:white;border:1px solid #b1b8ae;border-radius:3px;font:16px Arial;color:#192620;height:auto;padding:8px}
+.dg-net .net-year label{display:flex;align-items:center;gap:14px}
+.dg-net .net-year input{width:100px;margin:0;background:#283728;color:#effac7;border-color:#637654}
+.dg-net .record{display:grid;grid-template-columns:135px minmax(0,1fr);gap:26px;align-items:center}
+.dg-net .seal{border:6px double currentColor;color:var(--brand);border-radius:50%;aspect-ratio:1;display:grid;place-items:center;font:bold 45px Georgia;opacity:.8}
+.dg-net blockquote,.dg-net .net-id{margin:14px 0 0;background:#00000008;padding:15px;border-left:4px solid var(--brand);font:17px Georgia;overflow-wrap:anywhere}
+.dg-net .private blockquote{margin:0 0 18px}
+.dg-net .net-actions{padding:14px 28px;border-top:1px solid #929c913f}
+.dg-net .net-actions button:first-child{background:transparent;color:inherit;border:0}
+.dg-net .net-actions button:last-child{background:var(--brand);border:0}
+.dg-net .final .net-actions button:last-child{background:#b4d873;color:#142017}
+.dg-net dl{display:grid;grid-template-columns:31% 1fr;margin:0 0 15px;overflow-wrap:anywhere}
+.dg-net :is(dt,dd){margin:0;padding:8px;border-bottom:1px solid #455143}
+.dg-net dt{color:#c8df92}
+.dg-net[data-era=archive] form{filter:sepia(.52);border-radius:0}
+.dg-net[data-era=outlaw] form{border-radius:0;font-family:monospace}
+@media(prefers-reduced-motion:no-preference){.dg-net form{animation:net-open .26s ease-out}@keyframes net-open{from{transform:translateY(-15px) scale(.96);opacity:0}}}
+@media(max-width:750px){.netdesk{display:block}.dg-net nav{display:flex;padding:0}.dg-net nav div{font-size:0;padding:8px;flex:1}.dg-net .now{font-size:12px}.dg-net main,.dg-net section{padding:12px}.dg-net .record{display:block}.dg-net .seal,.dg-net header span{display:none}.dg-net .roles button{padding:9px}.dg-net footer{font-size:10px}.dg-net .net-grid{gap:4px}}
+.dg-net .net-id img{width:55px;height:68px;object-fit:cover}.dg-net .net-id{gap:10px;flex-wrap:wrap}.dg-net .net-id small{font:11px monospace}

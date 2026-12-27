@@ -135,13 +135,74 @@ dialog.hc {width:min(970px,96vw);background:#161912;color:#e4e0ce;border:1px sol
 .hc[data-era=modern] .board:before {content:"▂▄▆█    ◈     DG   /   SECURE                                      ▣";white-space:pre;grid-column:1/-1;color:#c4c6a9;font:12px monospace;overflow:hidden}
 .hc-banner img:not(:only-child) {width:25%}
 @media(min-width:741px){.hc[data-era=modern] .board .photo {grid-row:3/5}}
-</style><body><h1>△ Highest Clearance</h1><p>Demo kreatora bez Foundry. Po zapisie demo pokazuje przykładowe cechy, umiejętności i sprzęt. Profesje i rzuty wymagają systemu Delta Green. Szkic jest lokalny, gotowy agent znika po odświeżeniu.</p><div class="directory-footer"></div><article hidden><div class="left-bar"></div><p></p></article>
+dialog.dg-net{width:min(980px,96vw);padding:0;max-height:94dvh;color:#e3e7d8;background:#111713;border:1px solid #57624d;border-radius:8px;box-shadow:0 28px 90px #000b;font:15px/1.4 Arial,sans-serif;color-scheme:light}
+.dg-net::backdrop{background:#090e0bdb}
+.dg-net *{box-sizing:border-box}
+.dg-net header,.dg-net footer,.net-actions,.net-id{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.dg-net header,.dg-net footer{padding:10px 24px;font:12px monospace;letter-spacing:1px;color:#b9c9ae}
+.dg-net header svg{width:37px}
+.dg-net header b{font:bold 17px Arial;letter-spacing:3px;color:#e3edcc}
+.dg-net header span{margin-right:auto}
+.dg-net button{width:auto;height:auto;background:#243126;border:1px solid #485642;padding:9px 16px;color:#edf2de;font:14px Arial;cursor:pointer;border-radius:4px}
+.dg-net button:hover{outline:2px solid #afd579}
+.dg-net header button{font-size:21px;padding:2px 10px}
+.netdesk{display:grid;grid-template-columns:190px minmax(0,1fr);border-block:1px solid #374136}
+.dg-net nav{padding:24px 0}
+.dg-net nav div{padding:14px;color:#939f93;font:14px Arial;border-left:3px solid transparent}
+.dg-net nav small{margin-right:9px;font:12px monospace}
+.dg-net .now{border-color:#c1df77;background:#293326;color:#e1efa9}
+.dg-net .past small{color:#bbe37c}
+.dg-net main{padding:26px;background:linear-gradient(#a6ad780c 1px,transparent 1px),linear-gradient(90deg,#a6ad780c 1px,transparent 1px),radial-gradient(ellipse at 50% 50%,#39443a,#1b231f);background-size:30px 30px,30px 30px,auto}
+.dg-net form{--brand:#183e61;background:#faf9f4;color:#172327;box-shadow:0 12px 30px #0007;border-radius:7px;overflow:hidden;margin:0}
+.dg-net .net-url{padding:11px 18px;font:12px monospace;background:#d9dedb;color:#435249}
+.dg-net h2{margin:0;padding:19px 28px;background:var(--brand);color:white;border:0;text-shadow:none;font:bold 29px Georgia}
+.dg-net section{padding:22px 28px}
+.dg-net h3{margin:0 0 16px;font:bold 20px Georgia;color:var(--brand);border:none}
+.dg-net .faculty{--brand:#73233c}
+.dg-net .faculty h2{border-bottom:5px solid #c9ab6a}
+.dg-net .clinic{--brand:#00655f;background:#eefafa}
+.dg-net .lab{--brand:#473991}
+.dg-net .military{--brand:#404834;background:#edeadd;font-family:monospace}
+.dg-net .private{--brand:#85402d;background:#fff7ee}
+.dg-net .dmv{--brand:#245178}
+.dg-net .agency h2,.dg-net .military h2,.dg-net .dmv h2{font:bold 23px Arial;text-transform:uppercase;letter-spacing:1px}
+.dg-net .lab h2,.dg-net .clinic h2{font:27px Arial}
+.dg-net .private h2{font:italic 32px Georgia}
+.dg-net .start,.dg-net .final{--brand:#19231c;background:#18211b;color:#e2eadb;border:1px solid #50604d}
+.dg-net :is(.start,.final) .net-url{background:#29352c;color:#bcceaf}
+.dg-net .start h2,.dg-net .final h2{font:bold 29px Arial;padding-bottom:0}
+.dg-net .roles,.dg-net .net-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.dg-net .roles button{text-align:left;padding:17px;font:13px Arial;color:#afbfaa}
+.dg-net .roles b{display:block;color:#f0f3db;font-size:18px;margin:6px 0}
+.dg-net .roles small{color:#bedb84;font:12px monospace}
+.dg-net label{display:block;font:bold 13px Arial;margin:0 0 10px}
+.dg-net :is(input,textarea,select){display:block;width:100%;margin-top:5px;background:white;border:1px solid #b1b8ae;border-radius:3px;font:16px Arial;color:#192620;height:auto;padding:8px}
+.dg-net .net-year label{display:flex;align-items:center;gap:14px}
+.dg-net .net-year input{width:100px;margin:0;background:#283728;color:#effac7;border-color:#637654}
+.dg-net .record{display:grid;grid-template-columns:135px minmax(0,1fr);gap:26px;align-items:center}
+.dg-net .seal{border:6px double currentColor;color:var(--brand);border-radius:50%;aspect-ratio:1;display:grid;place-items:center;font:bold 45px Georgia;opacity:.8}
+.dg-net blockquote,.dg-net .net-id{margin:14px 0 0;background:#00000008;padding:15px;border-left:4px solid var(--brand);font:17px Georgia;overflow-wrap:anywhere}
+.dg-net .private blockquote{margin:0 0 18px}
+.dg-net .net-actions{padding:14px 28px;border-top:1px solid #929c913f}
+.dg-net .net-actions button:first-child{background:transparent;color:inherit;border:0}
+.dg-net .net-actions button:last-child{background:var(--brand);border:0}
+.dg-net .final .net-actions button:last-child{background:#b4d873;color:#142017}
+.dg-net dl{display:grid;grid-template-columns:31% 1fr;margin:0 0 15px;overflow-wrap:anywhere}
+.dg-net :is(dt,dd){margin:0;padding:8px;border-bottom:1px solid #455143}
+.dg-net dt{color:#c8df92}
+.dg-net[data-era=archive] form{filter:sepia(.52);border-radius:0}
+.dg-net[data-era=outlaw] form{border-radius:0;font-family:monospace}
+@media(prefers-reduced-motion:no-preference){.dg-net form{animation:net-open .26s ease-out}@keyframes net-open{from{transform:translateY(-15px) scale(.96);opacity:0}}}
+@media(max-width:750px){.netdesk{display:block}.dg-net nav{display:flex;padding:0}.dg-net nav div{font-size:0;padding:8px;flex:1}.dg-net .now{font-size:12px}.dg-net main,.dg-net section{padding:12px}.dg-net .record{display:block}.dg-net .seal,.dg-net header span{display:none}.dg-net .roles button{padding:9px}.dg-net footer{font-size:10px}.dg-net .net-grid{gap:4px}}
+.dg-net .net-id img{width:55px;height:68px;object-fit:cover}.dg-net .net-id{gap:10px;flex-wrap:wrap}.dg-net .net-id small{font:11px monospace}
+</style><body><h1>△ Highest Clearance</h1><p>Demo kreatora bez Foundry. Po zapisie demo pokazuje przykładowe cechy, umiejętności i sprzęt. Profesje i rzuty wymagają systemu Delta Green. Szkic jest lokalny, gotowy agent znika po odświeżeniu.</p><div class="directory-footer"></div><button class="blank">Nowy aktor (symulacja Foundry)</button><article hidden><div class="left-bar"></div><p></p></article>
 <script type="module">
 const callbacks={},Hooks={on:(k,f)=>callbacks[k]=f},game={user:{name:"agencie",id:"demo",can:()=>true},world:{id:"demo"},packs:new Map(),items:[]};
+document.querySelector(".blank").onclick=()=>Actor.create({},{blank:true});
 const foundry={utils:{expandObject:x=>x}};
-const Actor={create:async x=>{
+const Actor={create:async (x,options={})=>{
  const card=document.querySelector("article");
- const actor={type:"agent",items:[{type:"gear",name:"Latarka"},{type:"gear",name:"Apteczka"}],system:{biography:{},statistics:Object.fromEntries(Object.entries({str:11,con:12,dex:14,int:15,pow:10,cha:10}).map(([k,value])=>[k,{value}])),skills:Object.fromEntries(Object.entries({Alertness:60,Drive:50,Search:40,Stealth:30,FirstAid:20}).map(([k,proficiency])=>[k,{proficiency}]))},getFlag:()=>actor.file,update:async patch=>{
+ const actor={id:"demoAgent",type:"agent",items:[{type:"gear",name:"Latarka"},{type:"gear",name:"Apteczka"}],system:{biography:{},statistics:Object.fromEntries(Object.entries({str:11,con:12,dex:14,int:15,pow:10,cha:10}).map(([k,value])=>[k,{value}])),skills:Object.fromEntries(Object.entries({Alertness:60,Drive:50,Search:40,Stealth:30,FirstAid:20}).map(([k,proficiency])=>[k,{proficiency}]))},getFlag:()=>actor.file,update:async patch=>{
  for(const [k,v] of Object.entries(patch)){
  if(k==="name")actor.name=v;
  if(k.startsWith("system.biography."))actor.system.biography[k.split(".").pop()]=v;
@@ -153,7 +214,8 @@ const Actor={create:async x=>{
  card.querySelector("p").textContent=[actor.name,...Object.values(actor.system.biography),eras[actor.file.era][0],actor.file.cover].filter(Boolean).join("\n");
  callbacks.renderDGAgentSheet({actor,element:card,isEditable:true},card);
  }}};
- await actor.update(x);
+ if(options.blank){actor.name="Nowy agent";callbacks.createActor(actor,{},game.user.id);return actor;}
+ await actor.update(x);callbacks.createActor(actor,options,game.user.id);
  return actor;
 }};
 const STATES=[
@@ -245,6 +307,178 @@ async function setup(actor, uuid) {
   const {default: assign} = await import(new URL("../../systems/deltagreen/module/applications/profession-setup-flow.js",import.meta.url));
   await assign(actor, item.toObject());
 }
+
+
+const paths = [
+  ["Antropolog","Uniwersytet Northbridge","Katedra antropologii","northbridge.edu","md5gUq3lBj9CkZLR","Stopień lub tytuł",["MA","PhD","Professor"],"Zakres badań",["Antropologia kulturowa","Antropologia sądowa","Etnografia"],"Fieldnotes Press","Tytuł ostatniej publikacji","Monografia o obrzędach pogrzebowych"],
+  ["Historyk","Uniwersytet Northbridge","Instytut historii","northbridge.edu","ZFTI2GzBvzwdkuzq","Stopień lub tytuł",["MA","PhD","Professor"],"Epoka",["Starożytność","Średniowiecze","Historia nowożytna","Historia USA"],"Grey & Sons","Sygnatura lub nazwa zamówionego rękopisu","Listy z wyprawy polarnej"],
+  ["Agent federalny","Federal Personnel Service","Kartoteka funkcjonariuszy","personnel.gov","0PMHDVKh8plI1FIs","Agencja",["FBI","DEA","ATF","US Marshals Service","Secret Service","Homeland Security Investigations"],"Wydział",["Dochodzeniowy","Przestępczość zorganizowana","Kontrwywiad","Ochrona","Dochodzenia finansowe"],"Meridian Travel","Cel ostatniej podróży służbowej","Denver, przesłuchanie świadka"],
+  ["Lekarz","St. Anselm Medical Center","Znajdź lekarza","st-anselm.org","dNu3mt3wTQ00TMsK","Specjalizacja",["Chirurgia","Psychiatria","Medycyna ratunkowa","Patomorfologia","Interna"],"Stanowisko",["Lekarz rezydent","Specjalista","Ordynator"],"Hale Medical","Ostatnio zamówiony sprzęt","Zestaw narzędzi sekcyjnych"],
+  ["Naukowiec","Aster Research Institute","Zespoły badawcze","aster-research.org","lp0CQ0AJm89yX5x6","Dyscyplina",["Fizyka","Chemia","Biologia","Geologia","Astronomia"],"Stanowisko",["Asystent","Pracownik naukowy","Kierownik laboratorium"],"Vesper Analytics","Nazwa zleconej analizy","Skład próbki z odwiertu"],
+  ["Siły specjalne","Department of Defense","Ewidencja przydziałów","records.mil","ZIx4nl7VX79cTydU","Jednostka",["Army Special Forces","Navy SEALs","75th Ranger Regiment","Marine Raiders","Air Force Pararescue"],"Funkcja",["Dowódca zespołu","Medyk","Łącznościowiec","Zwiadowca"],"Summit Outfitters","Pozycja na ostatniej fakturze","Zestaw do wspinaczki lodowej"]
+];
+const recruitKey = actor => key()+".recruit."+(actor?.id||"new");
+
+function recruit(actor=null){
+  if(document.querySelector("dialog.dg-net,dialog.hc"))return;
+  const store=recruitKey(actor);
+  let d={name:actor?.name||"",year:new Date().getFullYear(),state:"CA",heightCm:178};
+  try{Object.assign(d,JSON.parse(localStorage.getItem(store)));}catch{}
+  let stage=Number.isInteger(d.stage)&&paths[d.role]?d.stage:0,busy=false;
+  const dlg=document.createElement("dialog");
+  dlg.className="dg-net";
+  dlg.setAttribute("aria-label","Kreator postaci");
+  dlg.innerHTML=`<header>${emblem}<b>DELTA GREEN</b><span>REKRUTACJA</span><button aria-label="Zamknij">×</button></header>
+    <div class="netdesk"><nav></nav><main></main></div><footer><span></span><output></output></footer>`;
+  const q=s=>dlg.querySelector(s), main=q("main");
+  q("header button").onclick=()=>{if(!busy)dlg.close();};
+  dlg.oncancel=e=>{if(busy)e.preventDefault();};
+  dlg.onclose=()=>dlg.remove();
+  document.body.append(dlg);
+  dlg.showModal();
+  const labels=["Profil zawodowy","Miejsce pracy","Rejestr stanowy","Ślad prywatny","Rekrutacja"];
+  const input=(key,title,type="text",attrs="")=>`<label>${title}<input name="${key}" type="${type}" required maxlength="90" ${attrs}></label>`;
+  const select=(key,title,options)=>`<label>${title}<select name="${key}" required>${options.map(x=>`<option>${x}</option>`).join("")}</select></label>`;
+  function persist(){
+    d.stage=stage;
+    try{localStorage.setItem(store,JSON.stringify(d));q("output").textContent="Szkic lokalny";}catch{q("output").textContent="Nie zapisano szkicu";}
+  }
+  function move(to){
+    if(busy)return;
+    stage=to;persist();render();
+  }
+  function render(){
+    const p=paths[d.role];
+    const academic=d.role<2;
+    const era=d.year<1990?"archive":d.year<2002?"outlaw":"modern";
+    dlg.dataset.era=era;
+    q("nav").innerHTML=labels.map((t,i)=>`<div class="${i===stage?"now":i<stage?"past":""}"><small>${i<stage?"✓":"0"+(i+1)}</small>${t}</div>`).join("");
+    q("footer span").textContent="DG  /  "+(stage+1)+" z 5   •   "+eras[era][0];
+    let address="dg.local / rekrutacja",brand="Wybierz zawód",body="",kind="start",action="Pobierz wpis →";
+    if(stage===0){
+      body=`<div class="net-year">${input("year","Rok kampanii","number",'min="1940" max="2099"')}</div>
+        <div class="roles">${paths.map(([name,org],i)=>`<button type="submit" value="${i}"><small>0${i+1} ↗</small><b>${name}</b>${org}</button>`).join("")}</div>`;
+    }else if(stage===1){
+      address=p[3]+" / directory";brand=p[1];kind=["faculty","faculty","agency","clinic","lab","military"][d.role];
+      body=`<h3>${p[2]}</h3><div class="record"><div class="seal">${["NB","NB","US","✚","Ar","★"][d.role]}</div><div>
+        ${input("name","Imię i nazwisko")}${select("rank",p[5],p[6])}${select("specialty",p[7],p[8])}</div></div><blockquote></blockquote>`;
+    }else if(stage===2){
+      address="motor-vehicles.gov / driver-record";brand="Department of Motor Vehicles";kind="dmv";
+      body=`<h3>Stanowy rejestr kierowców</h3><div class="net-grid">
+        ${input("birth","Data urodzenia","date",'max="'+(d.year-1)+'-12-31"')}
+        <label>Stan<select name="state">${STATES.map(s=>`<option value="${s[0]}">${s[1]}</option>`).join("")}</select></label>
+        <label>Miasto<select name="city"></select></label>
+        ${input("heightCm","Wzrost w cm","number",'min="90" max="240"')}
+        ${select("sex","Płeć",["M","F","X"])}${select("eyes","Kolor oczu",["Brown","Blue","Green","Gray","Amber","Hazel","Other"])}
+        </div><label>Zdjęcie do akt (opcjonalne, do 330 KB)<input type="file" accept="image/png,image/jpeg,image/webp"></label><div class="net-id"><b></b><small>RPG PROP · NOT VALID ID</small></div>`;
+    }else if(stage===3){
+      brand=p[9];address=brand.toLowerCase().replace(/[^a-z]/g,"")+".com / account";kind="private";
+      body=`<h3>Historia klienta</h3><blockquote></blockquote>${input("trace",p[10],"text",'placeholder="Np. '+p[11]+'"')}${input("contact","Osoba kontaktowa")}`;
+    }else{
+      brand="Teczka rekrutacyjna";kind="final";action=actor?"Zapisz agenta":"Utwórz agenta";
+      body=`<dl></dl><div class="net-grid">${input("alias","Kryptonim")}${input("unit","Sekcja")}</div><label>Instrukcja kontaktowa<textarea name="cover" maxlength="800" placeholder="Opcjonalnie"></textarea></label>
+        <small>Po zapisie dostępna profesja uruchomi konfigurację cech, umiejętności i więzi w Delta Green.</small>`;
+    }
+    const form=document.createElement("form");
+    form.className=kind;
+    form.innerHTML=`<div class="net-url">● ● ● &nbsp; ${era==="archive"?"ARCHIWUM / "+labels[stage]:address}</div><h2>${brand}</h2><section>${body}</section>${stage?`<div class="net-actions"><button type="button">← Wstecz</button><button type="submit">${action}</button></div>`:""}`;
+    main.replaceChildren(form);
+    dlg.scrollTop=0;
+    const f=form.elements;
+    for(const field of f)if(field.name&&d[field.name]!=null)field.value=d[field.name];
+    if(stage)q(".net-actions button").onclick=()=>move(stage-1);
+    function sync(event){
+      if(stage===2&&(!event||event.target===f.state)){
+        const cities=STATES[f.state.selectedIndex][6];
+        f.city.replaceChildren(...cities.map(c=>new Option(c,c)));
+        if(cities.includes(d.city))f.city.value=d.city;
+      }
+      for(const [k,v] of new FormData(form))d[k]=v.trim();
+      if(stage===1){
+        const person=(d.name||"—")+(academic?", "+d.rank:"");
+        q("blockquote").textContent=[
+          person+" — "+p[2]+". Prowadzi seminarium „"+d.specialty+"”. Przyjmuje studentów we wtorki, sala 214.",
+          person+" — "+p[2]+". Specjalizacja: "+d.specialty+". Dyżur w czytelni zbiorów specjalnych w czwartki.",
+          "Przydział służbowy • "+d.rank+" / "+d.specialty+" • "+person,
+          person+", MD • "+d.rank+" • "+d.specialty+". Przyjęcia po wcześniejszej rejestracji.",
+          person+" • "+d.specialty+" • "+d.rank+" / zespół badawczy 04",
+          "PRZYDZIAŁ  /  "+d.rank+"  /  "+person+"  /  "+d.specialty
+        ][d.role];
+      }
+      if(stage===2)q(".net-id b").textContent=d.name+"   /   "+d.city+", "+d.state+"   /   "+d.heightCm+" cm";
+      if(stage===3)q("blockquote").textContent=d.name+"   ·   "+d.city+", "+d.state;
+      if(event)persist();
+    }
+    form.oninput=sync;sync();
+    if(stage===2){
+      const showPhoto=()=>{
+        q(".net-id img")?.remove();
+        if(d.portrait){const image=new Image();image.src=d.portrait;image.alt="Zdjęcie agenta";q(".net-id").prepend(image);}
+      };
+      showPhoto();
+      q("input[type=file]").onchange=event=>{
+        const file=event.target.files[0];
+        if(!file)return;
+        if(file.size>330000||!/^image\/(jpeg|webp|png)$/.test(file.type)){
+          event.target.value="";q("output").textContent="Wybierz JPG, PNG lub WebP do 330 KB";return;
+        }
+        const reader=new FileReader();
+        form.inert=true;busy=true;
+        reader.onloadend=()=>{busy=false;form.inert=false;if(reader.result){d.portrait=reader.result;showPhoto();persist();}};
+        reader.readAsDataURL(file);
+      };
+    }
+    if(stage===4){
+      for(const [label,value] of [["Kandydat",d.name+" • "+p[0]],[p[1],d.rank+" / "+d.specialty],["DMV",d.birth+" • "+d.city+", "+d.state],[p[9],d.trace+" • "+d.contact]]){
+        const dt=document.createElement("dt"),dd=document.createElement("dd");
+        dt.textContent=label;dd.textContent=value;q("dl").append(dt,dd);
+      }
+    }
+    form.onsubmit=async e=>{
+      e.preventDefault();
+      if(busy)return;
+      sync();
+      for(const field of f)if(field.required&&!field.value.trim()){field.focus();q("output").textContent="Uzupełnij pole";return;}
+      if(stage===0){
+        const role=Number(e.submitter?.value??d.role??0);
+        if(role!==d.role)for(const k of ["rank","specialty","trace","contact"])delete d[k];
+        d.role=role;
+      }
+      if(stage<4){
+        busy=true;
+        form.inert=true;
+        q("output").textContent=stage?"Zapisano wpis • zamykanie okna":"Otwieranie kartoteki…";
+        if(!matchMedia("(prefers-reduced-motion: reduce)").matches)
+          await form.animate([{opacity:1},{opacity:0,transform:"scale(.92) translateY(12px)"}],{duration:240}).finished.catch(()=>{});
+        busy=false;move(stage+1);return;
+      }
+      busy=true;form.inert=true;
+      try{
+        const list=await professions();
+        const job=list.find(([uuid])=>uuid.endsWith("."+p[4]))?.[0]||"";
+        const bio={profession:p[0],sex:d.sex,age:String(d.year-Number(d.birth.slice(0,4))),employer:d.role===2||d.role===5?d.rank:p[1],education:academic?d.rank+" · "+p[2]:d.role===3?"MD · "+d.rank:d.specialty};
+        const driver={portrait:d.portrait||"",type:"RPG_CHARACTER_PROP",version:1,name:d.name,state:d.state,city:d.city,birth:d.birth.split("-").reverse().join("/"),heightCm:+d.heightCm,eyes:d.eyes,sex:d.sex,markStyle:"0"};
+        const file={alias:d.alias,unit:d.unit,year:+d.year,era,cover:d.cover,job,driver,collected:[0,1,2],sources:{role:d.role,rank:d.rank,specialty:d.specialty,trace:d.trace,contact:d.contact},notes:[p[1],d.rank,d.specialty,p[9]+" — "+d.trace,d.contact].join("\n")};
+        const patch={name:d.name,[`flags.${id}.file`]:file};
+        for(const [k,v] of Object.entries(bio))patch["system.biography."+k]=v;
+        if(actor)await actor.update(patch);
+        else actor=await Actor.create({type:"agent",...foundry.utils.expandObject(patch)},{renderSheet:false,hcRecruit:true});
+        if(!actor)throw Error("createActor");
+        try{localStorage.removeItem(store);}catch{}
+        dlg.close();actor.sheet.render(true);
+        if(job&&!hasJob(actor)){
+          try{await setup(actor,job);}catch(error){console.error(error);ui.notifications.warn("Akta zapisane. Dodaj profesję z kompendium.");}
+        }else if(!job)globalThis.ui?.notifications?.warn("Zapisano profil. Dodaj profesję z kompendium.");
+      }catch(error){console.error(error);busy=false;form.inert=false;q("output").textContent="Błąd zapisu. Sprawdź uprawnienia.";}
+    };
+  }
+  render();
+}
+
+Hooks.on("createActor",(actor,options,userId)=>{
+  if(userId!==game.user.id||options?.hcRecruit||actor.type!=="agent"||actor.getFlag(id,"file")||hasJob(actor)||actor.system.biography?.profession)return;
+  recruit(actor);
+});
 
 async function openFile(actor = null) {
   if (document.querySelector("dialog.hc")) return;
@@ -497,8 +731,8 @@ Hooks.on("renderActorDirectory", (_,root)=>{
   const button = document.createElement("button");
   button.type = "button";
   button.className = "hc-new";
-  button.textContent = "△  Załóż akta agenta";
-  button.onclick = ()=>openFile();
+  button.textContent = "△  Kreator postaci";
+  button.onclick = ()=>recruit();
   footer.append(button);
 });
 
@@ -514,7 +748,7 @@ Hooks.on("renderDGAgentSheet", (app,root)=>{
   button.disabled = !app.isEditable;
   button.textContent = "△  " + (file?.alias || "Akta agenta") + (file && !hasJob(actor) ? " · dokończ" : "");
   button.title = [eras[file?.era]?.[0],file?.cover,"Otwórz akta"].filter(Boolean).join("\n");
-  button.onclick = ()=>openFile(actor);
+  button.onclick = ()=>file || hasJob(actor) || actor.system.biography?.profession ? openFile(actor) : recruit(actor);
   bar.querySelector(".hc-file")?.remove();
   bar.prepend(button);
 });
@@ -533,7 +767,7 @@ function welcome() {
       <small>● &nbsp; DOSTĘP PRZYZNANY</small>
       <h2></h2>
       <p>Potwierdź odbiór. Dalsze instrukcje otrzymasz od prowadzącego operację.</p>
-      <div><button autofocus>Potwierdź odbiór</button><button>Załóż akta agenta</button></div>
+      <div><button autofocus>Potwierdź odbiór</button><button>Kreator postaci</button></div>
       <label><input type="checkbox"> Nie pokazuj przy kolejnych wejściach</label>
     </div>`;
   const logo = new Image();
@@ -553,7 +787,7 @@ function welcome() {
   const preference = key()+".hideWelcome";
   try {
     check.checked = localStorage.getItem(preference) === "1";
-    if (localStorage.getItem(key())) create.textContent = "Wznów kompletowanie akt";
+    if (localStorage.getItem(recruitKey())) create.textContent = "Wznów kompletowanie akt";
   } catch {}
   if (!game.user.can("ACTOR_CREATE")) create.remove();
   enter.onclick = () => dialog.close();
@@ -561,7 +795,7 @@ function welcome() {
   dialog.onclose = () => {
     try { localStorage.setItem(preference, check.checked ? "1" : "0"); } catch {}
     dialog.remove();
-    if (dialog.returnValue === "create") openFile();
+    if (dialog.returnValue === "create") recruit();
   };
   document.body.append(dialog);
   dialog.showModal();
